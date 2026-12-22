@@ -1,0 +1,5 @@
+from sqlalchemy import create_engine
+engine = create_engine(DB_URL, pool_size=5)
+def get_session():
+    return Session(engine)
+# Connection pool timeout; review session cleanup.

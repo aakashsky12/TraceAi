@@ -1,0 +1,59 @@
+{
+  "dataset": "six synthetic controlled failures; templates intentionally align with the diagnostic rules; not held-out or production performance",
+  "scenarios": [
+    {
+      "scenario": "pool",
+      "expected": "database_pool",
+      "top1": "database_pool",
+      "top3_correct": true,
+      "source_hit": true,
+      "anomaly_count": 1
+    },
+    {
+      "scenario": "network",
+      "expected": "upstream_timeout",
+      "top1": "upstream_timeout",
+      "top3_correct": true,
+      "source_hit": true,
+      "anomaly_count": 1
+    },
+    {
+      "scenario": "memory",
+      "expected": "memory",
+      "top1": "memory",
+      "top3_correct": true,
+      "source_hit": true,
+      "anomaly_count": 1
+    },
+    {
+      "scenario": "dependency",
+      "expected": "missing_dependency",
+      "top1": "missing_dependency",
+      "top3_correct": true,
+      "source_hit": true,
+      "anomaly_count": 1
+    },
+    {
+      "scenario": "database",
+      "expected": "database_connection",
+      "top1": "database_connection",
+      "top3_correct": true,
+      "source_hit": true,
+      "anomaly_count": 1
+    },
+    {
+      "scenario": "auth",
+      "expected": "auth",
+      "top1": "auth",
+      "top3_correct": true,
+      "source_hit": true,
+      "anomaly_count": 1
+    }
+  ],
+  "top1_accuracy": 1.0,
+  "top3_accuracy": 1.0,
+  "source_hit_rate": 1.0,
+  "window_precision": 1.0,
+  "window_recall": 1.0,
+  "window_f1": 1.0
+}

@@ -1,0 +1,2 @@
+# Synthetic fixture
+connection-pool-demo.jsonl contains 240 generated log events, including 20 errors in one window. connection-pool-demo-source.py.txt is fictional source text. It is intentionally incomplete and must not be executed. Rename the latter to database.py for local source upload, or use the built-in demo loader. All six synthetic scenarios are generated in backend/app/evaluation/scenarios.py.
